@@ -10799,3 +10799,110 @@ header.masthead .post-heading .meta a {
 .education-item {
   margin-top: 3rem !important;
 }
+
+/* Home page navigation cards */
+.home-masthead {
+  margin-bottom: 0;
+}
+
+.home-links {
+  padding: 3.5rem 1.5rem 4.5rem;
+  background: #f8f9fa;
+}
+
+.home-links-inner {
+  width: min(100%, 760px);
+  margin: 0 auto;
+}
+
+.home-links h2 {
+  margin: 0 0 1.75rem;
+  color: #343a40;
+  font-size: 1.25rem;
+  letter-spacing: 0.14em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.home-links-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.15rem;
+}
+
+.home-page-card {
+  display: flex;
+  min-height: 130px;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  border: 1px solid #e6e9eb;
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: 0 5px 18px rgba(33, 37, 41, 0.045);
+  color: #212529;
+  text-decoration: none;
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.home-page-card:hover,
+.home-page-card:focus-visible {
+  transform: translateY(-4px);
+  border-color: rgba(0, 133, 161, 0.35);
+  box-shadow: 0 12px 26px rgba(33, 37, 41, 0.1);
+  color: #0085A1;
+}
+
+.home-page-card:focus-visible {
+  outline: 3px solid rgba(0, 133, 161, 0.35);
+  outline-offset: 3px;
+}
+
+.home-card-icon {
+  display: grid;
+  width: 3rem;
+  height: 3rem;
+  flex: 0 0 3rem;
+  place-items: center;
+  border-radius: 0.65rem;
+  background: rgba(0, 133, 161, 0.09);
+  color: #0085A1;
+  font-size: 1.2rem;
+}
+
+.home-card-title {
+  font-family: "Open Sans", sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.home-card-arrow {
+  margin-left: auto;
+  color: #0085A1;
+  font-size: 0.9rem;
+  transition: transform 180ms ease;
+}
+
+.home-page-card:hover .home-card-arrow,
+.home-page-card:focus-visible .home-card-arrow {
+  transform: translateX(4px);
+}
+
+@media (max-width: 767.98px) {
+  .home-links {
+    padding: 2.75rem 1.25rem 3.5rem;
+  }
+
+  .home-page-card {
+    min-height: 112px;
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-page-card,
+  .home-card-arrow {
+    transition: none;
+  }
+}
